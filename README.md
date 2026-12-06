@@ -566,7 +566,8 @@ body {
 ```
 
 ## OUTPUT:
-c:\Users\acer\Pictures\Screenshots\Screenshot 2026-12-06 142504.png
+<img width="1895" height="831" alt="Screenshot 2026-12-06 142504" src="https://github.com/user-attachments/assets/3e0d4c94-ad4b-4910-a6fa-97d36dfce036" />
+
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
