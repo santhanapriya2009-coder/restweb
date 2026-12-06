@@ -28,8 +28,11 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 ## PROGRAM:
+
+
+administration.html
 ```
-admininistration.html
+
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Administration</title><link rel="stylesheet" href="style.css"></head><body>
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>ROYAL <b>SPICE</b><small>AUTHENTIC INDIAN CUISINE</small></span></a></header>
@@ -45,6 +48,7 @@ admininistration.html
 </div></main><footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kisothkumar E</strong></p></footer></body></html>
 ```
 contact.html
+```
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Contact Us</title><link rel="stylesheet" href="style.css"></head><body>
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>ROYAL <b>SPICE</b><small>AUTHENTIC INDIAN CUISINE</small></span></a></header>
@@ -54,6 +58,7 @@ contact.html
 <div class="contact-note"><h2>Come hungry. Leave happy.</h2><p>Whether you are planning a family lunch, a casual dinner or a special celebration, our team is ready to welcome you.</p><div class="map-placeholder">ROYAL SPICE<br><small>Anna Nagar · Chennai</small></div></div></section></main><footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kisothkumar E</strong></p></footer></body></html>
 ```
 index.html
+```
 <!DOCTYPE html>
 <html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Home</title><link rel="stylesheet" href="style.css"></head>
@@ -73,6 +78,7 @@ index.html
 </body></html>
 ```
 menu.html
+```
  <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Menu</title><link rel="stylesheet" href="style.css"></head><body>
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>ROYAL <b>SPICE</b><small>AUTHENTIC INDIAN CUISINE</small></span></a></header>
@@ -94,6 +100,7 @@ menu.html
 </div></main><footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kisothkumar E</strong></p></footer></body></html>
 ```
 style.css
+```
 * {
     box-sizing: border-box;
 }
@@ -557,6 +564,7 @@ body {
     }
 }
 ```
+
 ## OUTPUT:
 c:\Users\acer\Pictures\Screenshots\Screenshot 2026-12-06 142504.png
 
